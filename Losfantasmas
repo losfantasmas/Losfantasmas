@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Fantasmas</title>
+
+<style>
+body {
+    margin:0;
+    font-family:Arial;
+    background:#050505;
+    color:#00ffff;
+}
+
+/* neon glow /
+.neon {
+    text-shadow: 0 0 5px #00ffff, 0 0 20px #00ffff;
+}
+
+header {
+    text-align:center;
+    padding:2rem;
+}
+
+nav {
+    background:#111;
+    padding:10px;
+    text-align:center;
+}
+
+nav a {
+    margin:10px;
+    color:#00ffff;
+    text-decoration:none;
+}
+
+.hero {
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:url('https://images.unsplash.com/photo-1598107670711-98343743c518?auto=format&fit=crop&w=1920&q=80') center/cover;
+}
+
+.section {
+    padding:2rem;
+}
+
+/ events /
+.event {
+    background:#111;
+    padding:1rem;
+    margin:10px 0;
+}
+
+/ members /
+.members {
+    display:flex;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.member {
+    background:#111;
+    padding:1rem;
+    border-radius:10px;
+    width:250px;
+}
+
+/ button */
+.btn {
+    background:#00ffff;
+    color:#000;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="neon">Los Fantasmas</h1>
+    <p>Car Club Nocturno</p>
+</header>
+
+<nav>
+    <a href="#events">Eventos</a>
+    <a href="#members">Miembros</a>
+    <a href="#instagram">Instagram</a>
+</nav>
+
+<section class="hero">
+    <div>
+        <h2 class="neon">Bienvenido</h2>
+        <p>Donde los motores hablan en la noche</p>
+        <button class="btn" onclick="window.open('https://www.instagram.com/sfl.losfantasmas')">
+            Síguenos
+        </button>
+    </div>
+</section>
+
+<section id="events" class="section">
+    <h2 class="neon">Eventos & Meets</h2>
+
+    <div class="event">📍 May 10, 2026 – Miami Night Meet (10PM)</div>
+    <div class="event">📍 June 5, 2026 – Street Showcase (9:30PM)</div>
+</section>
+
+<section id="members" class="section">
+    <h2 class="neon">Miembros</h2>
+
+    <div class="members">
+        <div class="member">
+            <h3>Ghost Rider</h3>
+            <p>Dodge Charger</p>
+            <p>707 HP</p>
+        </div>
+
+        <div class="member">
+            <h3>Phantom X</h3>
+            <p>BMW M4</p>
+            <p>503 HP</p>
+        </div>
+
+        <div class="member">
+            <h3>Shadow King</h3>
+            <p>Nissan GTR</p>
+            <p>600 HP</p>
+        </div>
+    </div>
+</section>
+
+<section id="instagram" class="section">
+    <h2 class="neon">Instagram</h2>
+    <p>Tap below to view our page:</p>
+    <button class="btn" onclick="window.open('https://www.instagram.com/sfl.losfantasmas')">
+        Open Instagram
+    </button>
+</section>
+
+<footer style="text-align:center;padding:2rem;background:#111;">
+    <p>© 2026 Los Fantasmas</p>
+</footer>
+
+</body>
+</html>
